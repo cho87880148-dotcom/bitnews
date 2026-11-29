@@ -1,12 +1,107 @@
 [
   {
+    "id": "516145ae13",
+    "title": "아담 백 “AI가 비트코인 암호체계 무너뜨린다? AI는 마법이 아니다”",
+    "link": "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-11-29T21:51:14.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 인공지능(AI)의 수학적 난제 해결 능력이 향상되면서 비트코인(BTC)의 암호체계가 위협받을 수 있다는 우려가 제기됐다. 그러나 비트코인 초기 개발에 영향을 미친 암호학자 아담 백 블록스트림 최고경영자(CEO)는 최근 AI의 기술적 성과가 비트코인의 보안 체계를 무력화할 가능성은 낮다고 반박했다. 29일(현지시각) 백 CEO는 소셜미디어 엑스(X)를 통해 최근 AI의 수학적 성과가 비트코인의 핵심 암호 기술인 SHA-256 해시 함수와 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/03/아담-백.jpg",
+    "categories": [
+      "디지털 자산",
+      "CMC",
+      "P 대 NP",
+      "SHA-256",
+      "마이클 세일러",
+      "블록스트림"
+    ]
+  },
+  {
+    "id": "8147d21d3a",
+    "title": "16년 잠들었던 비트코인 지갑 움직였다…양자컴퓨터 해킹 우려 재점화",
+    "link": "https://www.blockmedia.co.kr/archives/1171921?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-11-29T21:32:16.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 지난 2010년 이후 16년간 움직이지 않았던 비트코인(BTC) 지갑에서 거래가 발생하면서 양자컴퓨터와 인공지능(AI)을 활용한 해킹 가능성이 제기됐다. 전문가들은 이번 거래가 해킹에 따른 것이라는 증거는 없다고 일축했다. 다만 전체 비트코인 유통량의 약 35%가 미래 양자컴퓨터의 공격에 잠재적으로 노출될 수 있다는 분석도 나온다. 29일(현지시각) 디지털자산 전문매체 비인크립토에 따르면 지난 2010년 7월21일 이후 거래가 없었던 비트코인 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261130-060938.png",
+    "categories": [
+      "디지털 자산",
+      "AI",
+      "BIP-361",
+      "CMC",
+      "P2PKH",
+      "TFTC"
+    ]
+  },
+  {
+    "id": "ef36b1c958",
+    "title": "AI 시장 파고드는 블록체인…추론 서비스 수요 7.5배 급증",
+    "link": "https://www.blockmedia.co.kr/archives/1171916?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-11-29T21:17:51.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 블록체인 기술을 활용한 인공지능(AI) 추론 서비스 수요가 올해 들어 7.5배 증가한 것으로 나타났다. 구글과 오픈AI 등 대형 기술기업이 AI 인프라 시장을 주도하는 가운데 분산형 컴퓨팅 자원과 개인정보 보호 기능을 앞세운 블록체인 기반 AI 서비스도 빠르게 성장하고 있다. 29일(현지시각) 바이낸스 리서치에 따르면 블록체인 기반 AI 추론 서비스 제공업체 7곳의 일평균 토큰 처리량은 지난 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261130-055840.png",
+    "categories": [
+      "디지털 자산",
+      "AI 에이전트",
+      "AI 추론",
+      "CMC",
+      "베니스",
+      "블록체인 기반 AI"
+    ]
+  },
+  {
+    "id": "13a58b97be",
+    "title": "스트래티지, 오늘 MSCI 퇴출…세일러는 “비트코인 더 산다”",
+    "link": "https://www.blockmedia.co.kr/archives/1171914?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-11-29T21:00:12.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 세계 최대 비트코인(BTC) 보유 기업 스트래티지(옛 마이크로스트래티지)가 30일(현지시각) 모건스탠리캐피털인터내셔널(MSCI) 지수에서 퇴출된다. 지수 편출에 따른 10억달러 규모의 주식 매도 압력과 자금 조달 차질 우려에도 마이클 세일러 스트래티지 회장은 비트코인 추가 매입을 시사했다. 세일러 회장은 29일(현지시각) 소셜미디어 엑스(X)에 스트래티지의 비트코인 매입 이력을 나타낸 차트를 게시하며 “점들이 쌓이고 있다(The dots add up)”고 적었다. 세일러 회장은 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/06/mstr-strategy.jpg",
+    "categories": [
+      "디지털 자산",
+      "CMC",
+      "MSCI",
+      "마이클 세일러",
+      "메타플래닛",
+      "비트코인"
+    ]
+  },
+  {
+    "id": "f67b4133d1",
+    "title": "[뉴욕 코인시황] 비트코인 6만달러 회복… 숏스퀴즈 기대감 “6만1400달러가 고비”",
+    "link": "https://www.blockmedia.co.kr/archives/1171911?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-11-29T20:35:21.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 5만8000달러대까지 밀렸다가 6만달러선을 회복했다. 파생상품 시장에서는 매도(숏) 포지션의 연쇄 청산에 따른 추가 상승 기대감이 나오는 가운데 6만1400달러 저항선 돌파 여부가 단기 반등의 분수령으로 꼽힌다. 30일 오전 5시24분(한국시각) 트레이딩뷰에 따르면 비트스탬프에서 비트코인은 24시간 전보다 1.97% 오른 6만481달러에 거래됐다. 전날 오후 7시30분께 5만8300달러 안팎까지 밀렸던 비트코인은 오후 10시30분을 기점으로 급반등하며 6만달러선을 되찾았다. 시가총액 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261130-053441.png",
+    "categories": [
+      "마켓",
+      "CMC",
+      "렉트캐피털",
+      "롱 포지션",
+      "박스권",
+      "비트코인"
+    ]
+  },
+  {
     "id": "d730a0dacc",
     "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
     "link": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "이정화 기자",
-    "published": "2026-11-29T11:45:52.0000000Z",
+    "published": "2026-11-29T11:45:52Z",
     "summary": "[블록미디어 이정화 기자] 엑스알피(XRP)의 기반 블록체인인 XRP레저(XRPL)의 온체인 활동이 11월 들어 급증했다가 월말로 갈수록 둔화하고 있다. 일일 결제 건수가 월초 고점 대비 68% 가까이 감소했다. 신규 계정 생성 건수도 절반 이상 줄었다. 29일 블록체인 데이터 플랫폼 엑스알피스캔(XRPSCAN)과 관련 외신에 따르면 지난 27일 XRP레저의 일일 결제 건수는 52만1986건으로 집계됐다. 지난 3일 기록한 161만9415건 대비 67.8% 감소한 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/08/20260808-161711.jpg",
     "categories": [
@@ -25,7 +120,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "James Jung 기자",
-    "published": "2026-11-29T11:37:20.0000000Z",
+    "published": "2026-11-29T11:37:20Z",
     "summary": "[블록미디어 James Jung 기자] 강형구 한양대 교수가 디지털자산기본법에 담긴 스테이블코인 발행사의 은행 과반 지분 요건과 디지털자산 거래소 대주주 지분 제한을 비판했다. 금융안정과 이용자 보호라는 공익적 명분이 기존 금융권의 진입 독점을 정당화하는 수단으로 작용할 수 있다는 지적이다. 강 교수는 29일 자신의 페이스북을 통해 정부가 최근 내놓은 디지털자산법의 문제점을 조목조목 지적하고, 대안을 제시했다. 미국 경제학자 브루스 얀들이 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261129-203710.jpg",
     "categories": [
@@ -44,7 +139,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "James Jung 기자",
-    "published": "2026-11-29T10:43:04.0000000Z",
+    "published": "2026-11-29T10:43:04Z",
     "summary": "[블록미디어 James Jung 기자] 인공지능(AI)이 기존 암호체계를 무력화할 기술을 확보했다는 소문이 사실일까? 갤럭시 리서치는 이를 뒷받침할 과학적 증거가 없다며 투자자들의 과도한 공포를 경계했다. 알렉스 손(Alex Thorn) 갤럭시 리서치 연구원은 29일(현지시각) X(옛 트위터)를 통해 최근 확산한 AI 암호 해독설의 출처와 전파 과정을 분석했다. 소문이 익명의 제보와 확인되지 않은 게시물을 통해 증폭됐다는 설명이다. 손 연구원은 “실제 증명은 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261129-194212.jpg",
     "categories": [
@@ -63,7 +158,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "양원모 기자",
-    "published": "2026-11-29T10:00:27.0000000Z",
+    "published": "2026-11-29T10:00:27Z",
     "summary": "[블록미디어 양원모 기자] 2018년 10월31일. 노르웨이 수도 오슬로 인근 뢰렌스코그(Lørenskog)의 한 저택. 집으로 돌아온 톰 하겐은 아내 안네-엘리사베트(Anne-Elisabeth) 대신 협박 편지 한 통을 발견했다. 편지에는 “아내를 납치했다”는 글과 함께 몸값으로 900만유로(당시 약 116억원)를 요구하는 내용이 담겨 있었다. 톰은 재산이 17억크로네(약 2338억원)에 달하는 백만장자 사업가였다. 사건 발생 8년이 지난 지금까지 안네-엘리사베트의 행방은 묘연하다. 몸값으로 요구된 금액의 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261127-163125.webp",
     "categories": [
@@ -82,7 +177,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "이정화 기자",
-    "published": "2026-11-29T09:02:13.0000000Z",
+    "published": "2026-11-29T09:02:13Z",
     "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 주말 5만8000달러대로 밀려났다. 현물 상장지수펀드(ETF) 자금 이탈과 기관 매도세가 이어지면서 투자심리가 위축된 모습이다. 시장에서는 추가 하락 가능성과 바닥 형성 전망이 엇갈리고 있다. 29일 오후 6시 현재 비트코인은 24시간 전보다 0.86% 하락한 5만8983.40달러에 거래됐다. 최근 한 달간 가파른 하락세를 보인 비트코인은 주말에도 뚜렷한 반등 동력을 확보하지 못했다. 디지털자산 시장의 공포·탐욕 지수는 8로 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261125-165214.webp",
     "categories": [
@@ -20477,20 +20572,6 @@
     ]
   },
   {
-    "id": "3dd9b65f75",
-    "title": "대만 안정기금 10번째 개입…비트코인 저점설, 2022년엔 어긋났다",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/435314",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "정민석",
-    "published": "2026-11-09T15:56:03Z",
-    "summary": "대만 국가금융안정기금이 6일 열 번째 시장 안정 임무를 승인하자, 기금의 개입 시점이 비트코인(BTC) 저점과 겹친다는 분석이 다시 나왔다. 다만 2022년에는 기금이 개입을 결정한 뒤에도 비트코인이 더 내려갔고, 이번 승인이 저점과 겹쳤는지는 가격 흐름이 더 쌓여야 가려진다. 대만 재정부는 6일 오후 3시 30분(한국시간) 열린 제131차 임시위원회에서 집행비서에게 상황에 따라 자금을 동원할 권한을 부여했다고 밝혔다. 결정의 목적은 대만 주식시장 안정이다. 기금이 사들이는 대상은 대만 주식 관련 자산이며 비트코인이 아니다. 자금 동원 승인과 실제 매수도 구분해야 한다. 대만 재정부가 공개한 관련 법령상 기금의 총 운용... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/2fzanncpf4.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
     "id": "618f0c1fbe",
     "title": "160억달러 디지털 크레딧 시장, 스트래티지 자체 집계 점유율 84%",
     "link": "https://www.tokenpost.kr/news/cryptocurrency/435315",
@@ -20500,6 +20581,20 @@
     "published": "2026-11-09T15:56:03Z",
     "summary": "스트래티지(Strategy, $MSTR)가 디지털 크레딧 시장을 상장 증권 10종, 명목가치 160억달러(약 21조7300억원)로 평가하고 자사 점유율을 84%로 제시했다. 두 수치 모두 회사 자체 집계다. 스트래티지는 10월 29일 3분기 실적 발표에서 이 수치를 공개했다. 마이클 세일러(Michael Saylor) 스트래티지 창업자 겸 회장은 이 자리에서 시장 규모를 160억달러, 자사 점유율을 84%로 제시했다. 그가 제시한 점유율은 회사가 정한 시장 범위를 기준으로 한다. 원화 환산은 11월 9일 한국은행 기준환율 1달러=1357.90원을 적용했다. 디지털 크레딧은 일반적인 기업 대출 시장을 가리키지 않는다. 스트래티지가 비트코인(BTC) 보유와 연계한 우선주 등... 더보기",
     "image": "https://f1.tokenpost.kr/2026/11/6p91uamia9.jpg",
+    "categories": [
+      "암호화폐"
+    ]
+  },
+  {
+    "id": "3dd9b65f75",
+    "title": "대만 안정기금 10번째 개입…비트코인 저점설, 2022년엔 어긋났다",
+    "link": "https://www.tokenpost.kr/news/cryptocurrency/435314",
+    "source": "토큰포스트",
+    "sourceSite": "https://www.tokenpost.kr",
+    "author": "정민석",
+    "published": "2026-11-09T15:56:03Z",
+    "summary": "대만 국가금융안정기금이 6일 열 번째 시장 안정 임무를 승인하자, 기금의 개입 시점이 비트코인(BTC) 저점과 겹친다는 분석이 다시 나왔다. 다만 2022년에는 기금이 개입을 결정한 뒤에도 비트코인이 더 내려갔고, 이번 승인이 저점과 겹쳤는지는 가격 흐름이 더 쌓여야 가려진다. 대만 재정부는 6일 오후 3시 30분(한국시간) 열린 제131차 임시위원회에서 집행비서에게 상황에 따라 자금을 동원할 권한을 부여했다고 밝혔다. 결정의 목적은 대만 주식시장 안정이다. 기금이 사들이는 대상은 대만 주식 관련 자산이며 비트코인이 아니다. 자금 동원 승인과 실제 매수도 구분해야 한다. 대만 재정부가 공개한 관련 법령상 기금의 총 운용... 더보기",
+    "image": "https://f1.tokenpost.kr/2026/11/2fzanncpf4.jpg",
     "categories": [
       "암호화폐"
     ]
@@ -30204,76 +30299,6 @@
       "미국 중간선거",
       "바이낸스 해킹",
       "비트코인"
-    ]
-  },
-  {
-    "id": "7de153c37e",
-    "title": "야코벤코, 피싱·사회공학을 가상자산 최대 위협으로 꼽아",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/432144",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "정민석",
-    "published": "2026-11-03T17:53:29Z",
-    "summary": "아나톨리 야코벤코(Anatoly Yakovenko) 솔라나 랩스(Solana Labs) 공동창업자는 4일 X 게시물에서 “피싱과 사회공학이 가상자산의 가장 큰 위협”이라고 말했다. 그는 암호 해독이나 양자컴퓨터 공격보다 이용자를 속이는 행위에 주의를 기울여야 한다는 취지로 발언했다. 야코벤코는 X 게시물에서 인공지능(AI)이 수학을 깨거나 양자컴퓨터가 공격하는 문제보다 사용자를 속이는 공격에 주의를 기울여야 한다는 취지로 밝혔다. 이 평가는 야코벤코의 견해다. 보안 사고 통계의 손실액 순위와 개인 이용자가 마주칠 위협의 빈도는 구분해 볼 필요가 있다. 발언에 앞서 솔라나 모바일(Solana Mobile)의 dApp 스토어 ‘App Spotlight’에는 시드... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/yfwqd2mpky.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "979e2e3ec8",
-    "title": "비트코인, 과거 저점 시점 근접 가능성…코언은 추가 하락 위험도 제시",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/432139",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이준한",
-    "published": "2026-11-03T17:37:08Z",
-    "summary": "비트코인(BTC)이 과거 약세장 저점이 형성된 시점 범위에 들어왔다는 분석이 나왔다. 벤저민 코언(Benjamin Cowen) 가상자산 분석가는 “비트코인이 과거 약세장 저점 형성 구간에 들어섰다”고 밝혔다. 코언은 10월 30일 공개한 ‘Bitcoin and the Cycle Clock’ 보고서에서 과거 주기의 시간 흐름을 이번 가격 조정과 비교했다. 보고서는 비트코인의 하락 위험과 판단을 무효화할 조건도 함께 제시했다. 보고서에 적힌 10월 18일 주간 종가는 8만2002달러(약 1억1024만원), 25일 종가는 8만48달러(약 1억761만원)다. 코언이 단기 흐름의 기준으로 앞서 제시한 8만3000달러(약 1억1158만원)를 두 종가 모두 밑돌았다. 비트코인은 10월 30일 장중... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/hu3shh0jyv.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "11fdaa0e53",
-    "title": "1대1 복구된 리퀴드 비트코인(LBTC)…페더레이션 페그아웃 제한",
-    "link": "https://www.tokenpost.kr/news/blockchain/432138",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "강이안",
-    "published": "2026-11-03T17:31:20Z",
-    "summary": "리퀴드 페더레이션(Liquid Federation)은 9월 보안 사고 뒤 깨진 리퀴드 비트코인(LBTC)의 비트코인(BTC) 1대1 담보를 복구했지만, 페더레이션 자체 페그아웃은 여전히 제한돼 있다. 페더레이션은 3일 공식 공지에서 리퀴드 노드의 준비금 증명 기능이나 공개 대시보드로 준비금 상태를 확인할 수 있다고 안내했다. 애덤 백(Adam Back) 블록스트림(Blockstream) CEO는 앞서 사고 뒤 리퀴드의 1대1 담보·상환 구조를 복구할 방침이라고 밝혔다. 비트코인과 리퀴드 비트코인 간 교환은 참여 업체들을 통해 수주 전부터 재개됐다. 사이드스왑(SideSwap)은 자체 입금과 출금은 열렸지만 페더레이션 자체 페그아웃은 제한돼 있다고... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/x0nflbe3by.jpg",
-    "categories": [
-      "블록체인"
-    ]
-  },
-  {
-    "id": "6e2fc6c09a",
-    "title": "1.83% 비트코인 현물 ETP 담은 반에크 WBMO 출시",
-    "link": "https://www.tokenpost.kr/news/market/432136",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "서도윤",
-    "published": "2026-11-03T17:30:57Z",
-    "summary": "반에크(VanEck)는 10월 27일 주식·채권·실물자산과 비트코인(BTC) 투자 노출을 담은 웰스 빌더 ETF(WBMO)를 출시했다. 11월 2일 보유내역에서 비트코인 현물 상장지수상품(ETP)인 HODL 비중은 1.83%였다. WBMO는 장기 자본 성장과 현재 소득을 추구하는 적극 운용형 ETF다. 주식과 채권을 바탕으로 금·원자재·천연자원 관련 자산을 더하고, 디지털자산에는 관련 ETP를 통해 투자한다. 반에크가 공개한 11월 2일 보유내역에는 총 37개 종목이 기재됐다. SP500 ETF인 SPYM이 17.45%로 가장 큰 비중을 차지했고, 나스닥100 ETF인 QQQM이 11.28%로 뒤를 이었다. WBMO는 비트코인을 직접 보유하지 않고 현물 ETP를 통해 간접적으로 노출된다.... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/1qh87a8q6a.jpg",
-    "categories": [
-      "마켓"
-    ]
-  },
-  {
-    "id": "b6171d8a8a",
-    "title": "트론 스테이블코인 시총, 7일간 2억5650만달러 증가",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/432132",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "정민석",
-    "published": "2026-11-03T17:18:58Z",
-    "summary": "트론(TRX) 네트워크의 스테이블코인 시가총액이 11월 3일 종료된 7일 동안 2억5650만달러(약 3447억원) 늘었다. 같은 기간 비교 대상 블록체인 가운데 증가액이 가장 컸다. 토큰터미널(Token Terminal)은 이 기간 블록체인별 스테이블코인 시가총액 증감액을 비교했다. 이번 1위는 해당 주간에 집계된 네트워크 간 순위다. 시가총액 증가액은 일주일 동안 이동한 송금액과 다르다. 특정 기간에 거래된 금액을 누적하는 전송량과 달리, 시가총액은 특정 시점에 유통되는 자산의 가치를 나타낸다. 디파이라마(DefiLlama)는 11월 3일 기준 트론에 있는 스테이블코인 시가총액을 약 942억7000만달러(약 126조6989억원)로 집계했다. 이 가운데... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/6025lbhf5m.jpg",
-    "categories": [
-      "암호화폐"
     ]
   },
   {
