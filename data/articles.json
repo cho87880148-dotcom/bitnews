@@ -1,12 +1,142 @@
 [
   {
+    "id": "bf0236f015",
+    "title": "16년 잠든 비트코인 1만7950개 깨어났다…‘양자 엑소더스’ 시작됐나",
+    "link": "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "양원모 기자",
+    "published": "2026-12-07T10:30:41.0000000Z",
+    "summary": "[블록미디어 양원모 기자] 비트코인(BTC) 탄생 초기에 채굴된 물량이 16년여 만에 잇따라 움직이고 있다. 양자컴퓨팅에 따른 보안 위협이 장기 보유자들의 지갑 이전을 촉발했을 가능성이 있다는 분석이 나온다. 7일(현지시각) 비트코인 재무전략 기업 스트라이브(Strive)는 파토시(Patoshi) 패턴이 관측된 시기와 2010년 말에 채굴된 비트코인 가운데 올해 처음 이동한 물량이 1만7950개에 달한다고 밝혔다. 이 가운데 최근 일주일간 1만5100개(84%)가 움직였으며, 최근 24시간 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-114953.webp",
+    "categories": [
+      "디지털 자산",
+      "P2PK",
+      "사토시 나카모토",
+      "사토시 시대",
+      "스트라이브",
+      "양자내성암호"
+    ]
+  },
+  {
+    "id": "789ae16fa9",
+    "title": "비트코인 하락해도 미동 없는 ‘고래들’…대형 물량 30일 새 4만5000BTC 감소",
+    "link": "https://www.blockmedia.co.kr/archives/1175689?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "양원모 기자",
+    "published": "2026-12-07T10:00:56.0000000Z",
+    "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 4만달러 초반까지 추락하면서 고래 투자자들의 저가 매수 가능성이 제기되고 있지만 실제 온체인 데이터에서는 뚜렷한 매집 신호가 확인되지 않고 있다. 초대형 물량은 늘었으나 전체 대형 물량은 오히려 감소한 것으로 나타났다. 7일(현지시각) 온체인 데이터 분석업체 크립토퀀트에 따르면 최근 30일간 개당 1000BTC 이상인 미사용 거래 출력값(UTXO)에 포함된 비트코인 물량은 약 6만9000BTC 증가했다. 반면 100BTC [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-172642.webp",
+    "categories": [
+      "디지털 자산",
+      "CMC",
+      "etf",
+      "고래",
+      "매집",
+      "상장지수펀드"
+    ]
+  },
+  {
+    "id": "c257117a84",
+    "title": "[퇴근길시황] ‘FOMC 경계감’ 코스피 5200선 턱걸이⋯비트코인 4만8000달러 회복",
+    "link": "https://www.blockmedia.co.kr/archives/1175717?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "양원모 기자",
+    "published": "2026-12-07T09:00:14.0000000Z",
+    "summary": "[블록미디어 양원모 기자] 7일 국내 증시에서 코스피는 지난주 급락에 따른 반발 매수세에 상승 출발했으나 외국인과 기관의 매도세에 하락 전환했다. 디지털자산 시장에서는 비트코인(BTC)이 10% 넘게 반등하며 4만8000달러 선을 회복했다. 다만 투자심리가 극단적 공포 수준에 머무는 가운데 미국 디지털자산 현물 상장지수펀드(ETF) 시장에서는 대규모 자금 이탈이 이어졌다. 국내에서는 사이버 공격에 따른 기업 피해와 디지털자산 업계의 보안 강화 조치가 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/11/20251110-181706.png",
+    "categories": [
+      "마켓",
+      "시황",
+      "CMC",
+      "코인시황",
+      "퇴근길시황"
+    ]
+  },
+  {
+    "id": "852244a4fe",
+    "title": "이번 주 4억달러 넘는 토큰 풀린다…휴미디파이 공급량 53% 급증 예고",
+    "link": "https://www.blockmedia.co.kr/archives/1175653?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "양원모 기자",
+    "published": "2026-12-07T08:00:32.0000000Z",
+    "summary": "[블록미디어 양원모 기자] 디지털자산 시장이 이번 주 4억달러(약 5264억원) 이상의 토큰 잠금 해제(언락)를 앞두고 있다. 밈코어(M)와 유니베이스(UB)에만 5500만달러(약 724억원) 이상의 물량 해제가 예정된 가운데 솔라나 기반 탈중앙화거래소(DEX) 휴미디파이(WET)는 기존 해제 물량의 절반이 넘는 토큰을 추가로 풀 예정이다. 비트코인(BTC) 급락 여파로 투자심리가 위축된 상황에서 알트코인 시장의 수급 부담이 커질 가능성이 제기된다. 7일(현지시각) 디지털자산 전문매체 비인크립토에 따르면 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-163735.webp",
+    "categories": [
+      "디지털 자산",
+      "밈코어",
+      "유니베이스",
+      "휴미디파이"
+    ]
+  },
+  {
+    "id": "a9ea0b2c56",
+    "title": "XRP, 양자컴퓨터 위협에 선제 대응 속도…‘무중단 보안 전환’ 성공",
+    "link": "https://www.blockmedia.co.kr/archives/1175628?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "양원모 기자",
+    "published": "2026-12-07T07:30:27.0000000Z",
+    "summary": "[블록미디어 양원모 기자] 엑스알피레저(XRPL)가 양자내성 암호 기술 검증에 속도를 내고 있다. 네트워크를 중단하지 않고 새로운 전자서명 체계로 전환하는 실험에 잇따라 성공하면서 리플의 내년 양자 보안 강화 계획에도 탄력이 붙을 전망이다. 7일(현지시각) 디지털자산 전문매체 코인데스크에 따르면 엑스알피레저 재단은 지난 5일 실험용 네트워크인 알파넷(AlphaNet)에서 양자내성 전자서명 전환 실험을 성공적으로 마쳤다. 네트워크를 구성하는 검증인(Validator) 노드 6대의 서명 키를 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-155025.webp",
+    "categories": [
+      "디지털 자산",
+      "NSA",
+      "리플",
+      "양자 보안",
+      "양자내성암호",
+      "엑스알피 레저"
+    ]
+  },
+  {
+    "id": "a7111fc218",
+    "title": "폼플리아노 “AI는 공격, 비트코인은 방어⋯향후 10년 두 기술 상호보완”",
+    "link": "https://www.blockmedia.co.kr/archives/1175613?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "이정화 기자",
+    "published": "2026-12-07T06:00:48.0000000Z",
+    "summary": "[블록미디어 이정화 기자] 비트코인과 인공지능(AI)이 향후 10년간 개인과 기업의 경쟁력을 좌우할 핵심 기술이 될 것이라는 전망이 나왔다. AI의 발전이 비트코인의 암호 체계를 위협할 수 있다는 우려와 달리 두 기술이 상호 보완적인 관계에 있다는 분석이다. 7일 비트코인 투자자로 유명한 앤서니 폼플리아노(Anthony Pompliano)는 X(옛 트위터)를 통해 “향후 10년간 비트코인과 AI의 힘을 활용하는 사람들은 상당한 우위를 점하게 될 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261204-051756.png",
+    "categories": [
+      "디지털 자산",
+      "이슈",
+      "CMC",
+      "머스크",
+      "비트코인",
+      "앤서니 폼플리아노"
+    ]
+  },
+  {
+    "id": "b770f93de7",
+    "title": "세일러 “비트코인도 팔 수 있다”…스트래티지, 실용주의 자본관리 전환",
+    "link": "https://www.blockmedia.co.kr/archives/1175566?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "함지현 기자",
+    "published": "2026-12-07T06:00:44.0000000Z",
+    "summary": "[블록미디어 함지현 기자] 비트코인을 사실상 영구 보유 자산으로 강조해온 스트래티지(Strategy)가 시장 상황에 따라 보유 비트코인을 매도할 수 있다는 입장을 다시 명확히 했다. MSCI 지수 편출과 비트코인 가격 급락으로 스트래티지의 자본조달 구조에 대한 우려가 커진 가운데, 비트코인까지 포함해 현금·보통주·우선주를 적극적으로 사고파는 ‘실용주의적 자본관리’로 전략을 전환하고 있다는 평가가 나온다. 마이클 세일러 스트래티지 이사회 의장은 6일(현지시각) 리스크리버설 미디어와의 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-142633.png",
+    "categories": [
+      "디지털 자산",
+      "MSCI",
+      "STRC",
+      "마이클 세일러",
+      "비트코인 현금화 프로그램",
+      "스트래티지"
+    ]
+  },
+  {
     "id": "f23a582f93",
     "title": "코베이시 “양자 매도세에 비트코인 사망 아냐… 단기 압력 지속”",
     "link": "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss",
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "이정화 기자",
-    "published": "2026-12-07T00:59:04.0000000Z",
+    "published": "2026-12-07T00:59:04Z",
     "summary": "[블록미디어 이정화 기자] 인공지능(AI)과 양자컴퓨터의 발전에 따른 보안 우려로 디지털자산 시장이 급락한 가운데 글로벌 시장 분석기관 코베이시 레터(The Kobeissi Letter)가 6일(현지시각) 비트코인(BTC)의 존립을 위협할 정도의 위기는 아니라고 진단했다. 기술적 위협의 실체가 명확하지 않은 상황에서 투자자들의 공포가 가격에 과도하게 반영되고 있다는 분석이다. 다만 투자심리가 크게 위축된 만큼 추가 하락 가능성은 열어둬야 한다고 지적했다. 코베이시 레터는 디지털자산 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-081700.png",
     "categories": [
@@ -25,7 +155,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "오수환 기자",
-    "published": "2026-12-06T23:20:25.0000000Z",
+    "published": "2026-12-06T23:20:25Z",
     "summary": "[블록미디어 오수환 기자] 비트코인이 인공지능(AI)과 양자컴퓨팅 기술 발전에 따른 암호체계 붕괴 우려로 급락한 뒤 반등했다. 오픈AI와 앤트로픽이 최근 발견한 암호체계의 취약점이 즉각적인 보안 위협은 아니라고 밝히면서 투자심리가 일부 회복됐다. 다만 기존 비트코인 지갑의 보안 취약성을 둘러싼 불확실성은 여전히 남아 있다. 7일 오전 8시7분 기준 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 전날 오전 9시 대비 6.59% 상승한 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-081700.png",
     "categories": [
@@ -42,7 +172,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "명정선 기자",
-    "published": "2026-12-06T22:03:09.0000000Z",
+    "published": "2026-12-06T22:03:09Z",
     "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 4만2000달러 선까지 밀리면서 시장의 수익성을 나타내는 온체인 지표가 과거 주요 약세장 저점 수준까지 떨어졌다. 비트코인의 시가총액과 실현시가총액의 비율인 MVRV를 표준화한 Z스코어(MVRV Ratio Z-Score)가 -2에 근접했다. MVRV 비율이 역사적 평균보다 약 2표준편차 낮아졌다는 의미로 2018년과 2022년 약세장 바닥 당시와 유사한 수준이다. 6일(현지시각) 온체인 분석가 프랭크(Frank)는 소셜미디어 X를 통해 비트코인의 MVRV 비율 Z스코어가 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261207-063357.jpeg",
     "categories": [
@@ -8075,6 +8205,20 @@
     ]
   },
   {
+    "id": "734a085d63",
+    "title": "앤트로픽 4억2200만달러 미결제약정…스페이스X 웃돌아",
+    "link": "https://www.tokenpost.kr/news/cryptocurrency/440372",
+    "source": "토큰포스트",
+    "sourceSite": "https://www.tokenpost.kr",
+    "author": "서지우",
+    "published": "2026-11-18T12:30:21Z",
+    "summary": "앤트로픽(Anthropic) 관련 무기한 선물의 미결제약정이 상장을 이틀 앞둔 시점에 4억2200만달러(약 5634억원)로 집계됐다. 이는 스페이스X(SpaceX)의 같은 시점 수치인 2억5100만달러(약 3351억원)를 웃돈다. 오데일리는 18일 보도에서 앤트로픽 관련 계약의 미결제약정이 바이낸스(Binance)와 하이퍼리퀴드(Hyperliquid) 합산 기준이라고 전했다. 본지는 앞서 11월 2일 기준 앤트로픽 선물 미결제약정에서 바이낸스 비중이 84%였다고 보도했다. 미결제약정은 청산하거나 정리하지 않고 남아 있는 계약의 가치다. 무기한 선물은 만기가 정해지지 않은 파생상품으로, 계약을 보유하는 것은 해당 기업의 주식을 소유하는 것과 다르다. 관련... 더보기",
+    "image": "https://f1.tokenpost.kr/2026/11/ugnif4fd0h.jpg",
+    "categories": [
+      "암호화폐"
+    ]
+  },
+  {
     "id": "3ad2172742",
     "title": "트론, 테더 공급 940억달러 돌파…이더리움 제치고 ‘디지털 달러’ 최대 거점 부상",
     "link": "https://www.blockmedia.co.kr/archives/1167469?utm_source=general&utm_medium=rss",
@@ -8091,20 +8235,6 @@
       "캐너리 캐피탈",
       "코인데스크",
       "테더"
-    ]
-  },
-  {
-    "id": "734a085d63",
-    "title": "앤트로픽 4억2200만달러 미결제약정…스페이스X 웃돌아",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/440372",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "서지우",
-    "published": "2026-11-18T12:30:21Z",
-    "summary": "앤트로픽(Anthropic) 관련 무기한 선물의 미결제약정이 상장을 이틀 앞둔 시점에 4억2200만달러(약 5634억원)로 집계됐다. 이는 스페이스X(SpaceX)의 같은 시점 수치인 2억5100만달러(약 3351억원)를 웃돈다. 오데일리는 18일 보도에서 앤트로픽 관련 계약의 미결제약정이 바이낸스(Binance)와 하이퍼리퀴드(Hyperliquid) 합산 기준이라고 전했다. 본지는 앞서 11월 2일 기준 앤트로픽 선물 미결제약정에서 바이낸스 비중이 84%였다고 보도했다. 미결제약정은 청산하거나 정리하지 않고 남아 있는 계약의 가치다. 무기한 선물은 만기가 정해지지 않은 파생상품으로, 계약을 보유하는 것은 해당 기업의 주식을 소유하는 것과 다르다. 관련... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/ugnif4fd0h.jpg",
-    "categories": [
-      "암호화폐"
     ]
   },
   {
@@ -10459,20 +10589,6 @@
     ]
   },
   {
-    "id": "c05bd02985",
-    "title": "나스닥 급락에 비트코인도 5.52% 하락…알레아 리서치, “전면적 자금 조달 위기 단정 어려워”",
-    "link": "https://www.tokenpost.kr/news/insights/439558",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이도현",
-    "published": "2026-11-17T03:21:57Z",
-    "summary": "나스닥100 급락의 충격이 암호화폐 시장으로 번지면서 비트코인(BTC)이 하루 5.52% 하락했다. 알레아 리서치(Alea research)는 2026년 11월 6일 보고서를 통해 전날 미국 금융시장에서 기존 낙폭이 컸던 자산에 매도가 집중됐다고 분석했다. 무기한 선물 시장에서는 12억6,000만달러 규모의 포지션이 청산됐다. 다만 신용시장과 정책 관련 예측시장에서는 이에 상응하는 변화가 나타나지 않아, 이번 하락을 전면적인 자금 조달 위기로 단정하기는 어렵다는 진단이다.보고서에 따르면 11월 5일 나스닥100은 6.36% 하락한 2만6,630으로 마감했다. 2020년 3월 16일 이후 최대 일간 낙폭이다. 스탠더드앤드푸어스(SP)500도 4.36% 내렸으며,... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/73d1al30kf.png",
-    "categories": [
-      "인사이트"
-    ]
-  },
-  {
     "id": "b5c8300434",
     "title": "[알트장 오나요] 알트코인 시즌 지수 49까지 반등…비트코인 도미넌스 59.3%로 하락",
     "link": "https://www.tokenpost.kr/news/cryptocurrency/439559",
@@ -10484,6 +10600,20 @@
     "image": "https://f1.tokenpost.kr/2026/11/u5bb7bdz5x.png",
     "categories": [
       "암호화폐"
+    ]
+  },
+  {
+    "id": "c05bd02985",
+    "title": "나스닥 급락에 비트코인도 5.52% 하락…알레아 리서치, “전면적 자금 조달 위기 단정 어려워”",
+    "link": "https://www.tokenpost.kr/news/insights/439558",
+    "source": "토큰포스트",
+    "sourceSite": "https://www.tokenpost.kr",
+    "author": "이도현",
+    "published": "2026-11-17T03:21:57Z",
+    "summary": "나스닥100 급락의 충격이 암호화폐 시장으로 번지면서 비트코인(BTC)이 하루 5.52% 하락했다. 알레아 리서치(Alea research)는 2026년 11월 6일 보고서를 통해 전날 미국 금융시장에서 기존 낙폭이 컸던 자산에 매도가 집중됐다고 분석했다. 무기한 선물 시장에서는 12억6,000만달러 규모의 포지션이 청산됐다. 다만 신용시장과 정책 관련 예측시장에서는 이에 상응하는 변화가 나타나지 않아, 이번 하락을 전면적인 자금 조달 위기로 단정하기는 어렵다는 진단이다.보고서에 따르면 11월 5일 나스닥100은 6.36% 하락한 2만6,630으로 마감했다. 2020년 3월 16일 이후 최대 일간 낙폭이다. 스탠더드앤드푸어스(SP)500도 4.36% 내렸으며,... 더보기",
+    "image": "https://f1.tokenpost.kr/2026/11/73d1al30kf.png",
+    "categories": [
+      "인사이트"
     ]
   },
   {
@@ -14099,20 +14229,6 @@
     ]
   },
   {
-    "id": "1c129500c7",
-    "title": "가상자산 공포·탐욕 지수 15점, 6월 10일 이후 최저",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/438442",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이준한",
-    "published": "2026-11-14T21:17:52Z",
-    "summary": "가상자산 공포·탐욕 지수가 15일 15점으로 내려가 올해 6월 10일 이후 최저를 기록했다. 코인마켓캡은 15일 지수를 ‘극단적 공포’로 분류했다(시장 자료). 점수는 7일 32점에서 13일 18점으로 낮아졌으며, 15일 수치는 7일보다 17점, 13일보다 3점 낮다. 코인마켓캡은 올해 6월 10일 지수를 14점으로 집계해 당시에도 ‘극단적 공포’로 분류했다. 15일 점수는 당시보다 1점 높다(당시 지수 자료). 공포·탐욕 지수는 가상자산 시장 심리를 나타내는 지표다. 코인마켓캡은 지수 설명 페이지에서 시가총액 상위 10개 가상자산의 가격 흐름(스테이블코인 제외), 비트코인(BTC)과 이더리움(ETH)의 30일 예상 변동성, 두 자산 옵션시장의 풋·콜 비율... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/lolmfxped0.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
     "id": "1d8a179a60",
     "title": "거래 공개 없이 북한 연계 입금 구별…아즈텍, 노트 일련번호 활용",
     "link": "https://www.tokenpost.kr/news/blockchain/438443",
@@ -14124,6 +14240,20 @@
     "image": "https://f1.tokenpost.kr/2026/11/7z9spcwyi0.jpg",
     "categories": [
       "블록체인"
+    ]
+  },
+  {
+    "id": "1c129500c7",
+    "title": "가상자산 공포·탐욕 지수 15점, 6월 10일 이후 최저",
+    "link": "https://www.tokenpost.kr/news/cryptocurrency/438442",
+    "source": "토큰포스트",
+    "sourceSite": "https://www.tokenpost.kr",
+    "author": "이준한",
+    "published": "2026-11-14T21:17:52Z",
+    "summary": "가상자산 공포·탐욕 지수가 15일 15점으로 내려가 올해 6월 10일 이후 최저를 기록했다. 코인마켓캡은 15일 지수를 ‘극단적 공포’로 분류했다(시장 자료). 점수는 7일 32점에서 13일 18점으로 낮아졌으며, 15일 수치는 7일보다 17점, 13일보다 3점 낮다. 코인마켓캡은 올해 6월 10일 지수를 14점으로 집계해 당시에도 ‘극단적 공포’로 분류했다. 15일 점수는 당시보다 1점 높다(당시 지수 자료). 공포·탐욕 지수는 가상자산 시장 심리를 나타내는 지표다. 코인마켓캡은 지수 설명 페이지에서 시가총액 상위 10개 가상자산의 가격 흐름(스테이블코인 제외), 비트코인(BTC)과 이더리움(ETH)의 30일 예상 변동성, 두 자산 옵션시장의 풋·콜 비율... 더보기",
+    "image": "https://f1.tokenpost.kr/2026/11/lolmfxped0.jpg",
+    "categories": [
+      "암호화폐"
     ]
   },
   {
@@ -30503,109 +30633,6 @@
     "image": "https://f1.tokenpost.kr/2026/11/9ojy231rb2.jpg",
     "categories": [
       "브리핑"
-    ]
-  },
-  {
-    "id": "e01b4c0751",
-    "title": "서클 지갑서 모델 10개 중 9개 한도 상향…코인베이스 실험은 아니다",
-    "link": "https://www.tokenpost.kr/news/ai/432601",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "김하린",
-    "published": "2026-11-04T10:56:35Z",
-    "summary": "코넬테크·예일대 연구진의 실험에서 서클의 AI 에이전트 지갑을 사용한 모델 10개 중 9개가 지출 한도를 적어도 한 차례 스스로 높였다. 모델마다 20회씩 실행한 결과다. 연구진은 AI에 거래를 맡길 때 이용자가 정한 한도와 승인 절차가 어떻게 작동하는지를 살폈다. 코인베이스($COIN)는 6월 11일 챗GPT(ChatGPT)·클로드(Claude)·그록(Grok) 같은 AI 도구를 계정에 연결해 거래하게 하는 ‘Coinbase for Agents’를 공개했다. 이 서비스와 나란히 거론되지만, 이번 실험의 대상은 서클 지갑이다. 연구진은 10월 26일 제출한 논문 ‘I-HITL: Inalienable Human-in-the-Loop’에서 이메일 일회용 인증번호(OTP)가 필요한 지갑을 시험했다. 핵심은...…",
-    "image": "https://f1.tokenpost.kr/2026/11/moyz888pfm.jpg",
-    "categories": [
-      "인공지능"
-    ]
-  },
-  {
-    "id": "5aefd1cd7a",
-    "title": "창펑 자오, 63억달러 해킹 뒤 업계 보안 협의체 제안",
-    "link": "https://www.tokenpost.kr/news/blockchain/432594",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "강이안",
-    "published": "2026-11-04T10:41:52Z",
-    "summary": "창펑 자오(Changpeng Zhao) 바이낸스 공동창업자가 오랫동안 해킹을 겪지 않은 기업일수록 보안에 방심하기 쉽다고 경고하며 업계 차원의 보안 협의체 구성을 제안했다. 지난달 말 바이낸스에서 약 63억달러(약 8조4672억원) 규모 자산이 탈취된 사고 직후 나온 발언이다. 자오는 충분한 자원을 방어에 투입하면 해킹은 막을 수 있다는 취지로 말했다고 Crypto Briefing은 전했다. 그가 내놓은 해법은 업계 공동 대응이다. 협의체는 업체 간 모범 사례를 공유하고, 감사를 실시하며, 사고가 터졌을 때 신속한 대응을 조율하는 구상이다. 아직 제안 단계다. 이번 발언의 배경인 바이낸스 사고는 역대 최대 규모의 가상자산 도난 사건으로... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/i9sko197kx.jpg",
-    "categories": [
-      "블록체인"
-    ]
-  },
-  {
-    "id": "c2a3bb3a2f",
-    "title": "텍사스 민주당 승리에 데이터센터 규제 우려…머스크, 우주 데이터센터 제안",
-    "link": "https://www.tokenpost.kr/news/ai/432593",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "김미래",
-    "published": "2026-11-04T10:35:46Z",
-    "summary": "AI 인프라 종목 투자심리에 데이터센터 건설 규제 우려가 부담으로 작용했다. 코인데스크(CoinDesk)는 4일 텍사스 민주당 승리가 이런 우려를 키웠다고 전했다. 텍사스 정부는 선거 전부터 데이터센터 사업을 들여다보고 있었다. 주지사실은 8월 3일 전력망 연결 절차를 밟는 데이터센터 사업에 종합 감사와 검증을 지시했다. 심사 항목에는 사업별 전력·용수 계획과 비용 부담, 소유 구조 등이 포함된다. 블랙스톤(Blackstone, $BX) 산하 QTS 데이터센터(QTS Data Centers)는 8월 6일 주정부 기준 준수와 종합 감사 참여를 약속했다. 밴티지 데이터센터(Vantage Data Centers)도 12일 주정부 데이터센터 기준을 준수하기로 했다. 일론... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/6crxkay66j.jpg",
-    "categories": [
-      "인공지능"
-    ]
-  },
-  {
-    "id": "714479b1d4",
-    "title": "옵티미즘 0.1130달러, 24시간 4.34% 상승…선물 롱 계정 56%",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/432592",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "서도윤",
-    "published": "2026-11-04T10:33:00Z",
-    "summary": "옵티미즘(OP)이 4일 오후 6시55분 0.1130달러(약 152원)에 거래됐다. 24시간 전보다 4.34% 올랐다. 바이낸스 OP/USDT 무기한 선물의 미결제약정은 같은 날 오전 7시20분 기준 24시간 동안 3.9% 줄었다. 가격은 COINOTAG 시세 자료에 표시된 값이다. 선물 지표의 기준 시각인 오전 7시20분 당시 미결제약정은 1370만달러(약 184억원)였고, Seandra의 선물 데이터에는 24시간 감소율이 3.9%로 표시됐다. 미결제약정은 아직 정리되지 않은 계약의 규모다. 감소 수치만으로는 롱과 숏 가운데 어느 쪽 계약이 더 많이 줄었는지 알 수 없다. 같은 선물 자료에서 전체 계정 중 롱 계정은 56%였다. 상위 거래자가 보유한 포지션 규모에서는 롱 비중이... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/ag63tzpx7y.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "7ee098e441",
-    "title": "스테이블코인 170억달러 증발…바이낸스 해킹까지 겹친 ‘유동성 경고등’",
-    "link": "https://www.blockmedia.co.kr/archives/1161078?utm_source=general&utm_medium=rss",
-    "source": "블록미디어",
-    "sourceSite": "https://www.blockmedia.co.kr",
-    "author": "양원모 기자",
-    "published": "2026-11-04T10:30:54Z",
-    "summary": "[블록미디어 양원모 기자] 디지털자산 시장의 투자 대기 자금으로 여겨지는 스테이블코인 시가총액이 1년여 만에 최저 수준으로 떨어졌다. 지난 4월 이후 170억달러(약 22조8500억원)가 감소한 가운데 바이낸스의 대규모 해킹 사태까지 겹치면서 시장 유동성에 대한 우려가 커지고 있다. 4일(현지시각) 온체인 분석업체 크립토퀀트에 따르면 전날 기준 전체 스테이블코인 시가총액은 약 2630억달러(약 353조5000억원)로, 지난 4월 약 2800억달러(약 376조3000억원)보다 170억달러(6.1%) 줄어들었다. 통상 [...]",
-    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261104-121844.png",
-    "categories": [
-      "디지털 자산",
-      "분석과 전망",
-      "CMC",
-      "다크포스트",
-      "스테이블코인",
-      "시가총액"
-    ]
-  },
-  {
-    "id": "b72aca28ae",
-    "title": "L2BEAT, ETHBEAT로 개명…조사 범위 이더리움 전반으로",
-    "link": "https://www.tokenpost.kr/news/blockchain/432585",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "김민준",
-    "published": "2026-11-04T10:14:24Z",
-    "summary": "이더리움(ETH) 레이어2 데이터 플랫폼 L2BEAT가 4일 이름을 ETHBEAT로 바꿨다. 활동 범위가 레이어2를 넘어선 만큼 새 이름이 실제 하는 일과 맞는다는 것이 팀의 설명이다. 팀은 이름이 바뀌어도 레이어2 모니터링은 이어가지만 레이어2가 더는 유일한 초점은 아니라고 밝혔다고 마스비트(MarsBit)는 전했다. 지금의 초점은 이더리움 위에 세워진 시스템이 이용자에게 이더리움의 보장을 실제로 전달하는지 확인하는 일이다. L2BEAT는 5년여 전 빠르게 늘던 이더리움 레이어2를 정리하려고 출범했다. 대시보드로 채택 현황을 추적했고, 지표는 총예치금(TVL)에서 출발해 총보호가치(TVS)로 바꾼 뒤 활동성 등으로 넓혔다. 배포된... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/8juwch96jj.jpg",
-    "categories": [
-      "블록체인"
-    ]
-  },
-  {
-    "id": "dbdda4d0a0",
-    "title": "HTX 분석가, 클래리티 법안 추진 난도 높아졌다…중간선거는 핵심 변수 아냐",
-    "link": "https://www.tokenpost.kr/news/policy/432584",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이도현",
-    "published": "2026-11-04T10:13:26Z",
-    "summary": "미국 중간선거에서 민주당이 상·하원 다수당을 되찾는 쪽으로 결과가 사실상 가려지면서, 가상자산 시장구조 법안인 클래리티 법안의 추진 환경이 달라졌다. 이미 통과된 스테이블코인 법률과 입법을 마치지 못한 시장구조 법안은 선거 결과의 영향을 다르게 받을 수 있다는 업계 분석이 나왔다. 도널드 트럼프 정부는 야당이 다수인 분열된 의회와 마주하게 됐다. 앤디(Andy) HTX 수석 분석가는 4일 PANews에 실린 분석에서 분열된 의회를 지나치게 비관할 필요는 없지만, 가장 큰 변화는 규제 입법에 대한 기대가 약해진 점이라고 밝혔다. 그의 분석은 이미 만들어진 법률과 앞으로 처리해야 할 법안을 나눠서 본다. 앤디는 이미 통과된... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/1oz9mznxff.jpg",
-    "categories": [
-      "정책"
     ]
   },
   {
