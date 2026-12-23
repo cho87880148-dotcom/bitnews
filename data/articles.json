@@ -1,12 +1,120 @@
 [
   {
+    "id": "439d5eff33",
+    "title": "이더리움, 양자내성 전환 속도…검증자 암호키부터 교체 추진",
+    "link": "https://www.blockmedia.co.kr/archives/1182652?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "이정화 기자",
+    "published": "2026-12-23T01:33:17.0000000Z",
+    "summary": "[블록미디어 이정화 기자] 이더리움이 양자컴퓨터의 공격에 대비해 네트워크 검증자의 암호키 교체를 추진한다. 우선 양자내성 암호키를 등록하는 데 드는 수수료를 면제하고 이후 네트워크 합의 과정에 새로운 전자서명 체계를 도입할 계획이다. 이더리움 인스티튜셔널(Ethereum Institutional)에 따르면 이더리움 핵심 개발자들은 차세대 네트워크 업그레이드인 ‘이자르(Izar)’의 핵심 과제로 양자내성 합의 체계인 ‘PQ-Orbit(EIP-8558)’ 도입을 원칙적으로 승인했다. 양자컴퓨터 위협에 검증자 서명 체계 개편 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261218-113400.png",
+    "categories": [
+      "디지털 자산",
+      "PQ-Orbit",
+      "검증자",
+      "양자내성 암호키",
+      "이더리움",
+      "이자르"
+    ]
+  },
+  {
+    "id": "879d8c7dbb",
+    "title": "비트코인 고점·약세장 예견한 렉트 캐피털 “2027년 바닥 다진다”…4만6000달러 주목",
+    "link": "https://www.blockmedia.co.kr/archives/1182621?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-12-23T00:56:24.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 지난해 초 비트코인 강세장의 정점과 올해 약세장을 예견했던 디지털자산 전문 분석가 렉트 캐피털(Rekt Capital)이 내년에는 비트코인이 바닥을 다지고 새로운 상승장을 준비할 것이라는 전망을 내놨다. 비트코인이 4년을 주기로 강세장과 약세장을 반복해 온 과거 흐름에 비춰보면 직전 약세장이 시작된 4만6000달러 부근이 이번 하락장에서 주요 지지선으로 작용할지도 관심사다. 렉트 캐피털은 23일 엑스(X·옛 트위터)를 통해 “2026년이 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-090655-scaled.jpeg",
+    "categories": [
+      "디지털 자산",
+      "4년 주기",
+      "CMC",
+      "렉트 캐피털",
+      "비트코인",
+      "약세장"
+    ]
+  },
+  {
+    "id": "96fa097a7b",
+    "title": "히바치, 기관용 외환시장 진출 본격화",
+    "link": "https://www.blockmedia.co.kr/archives/1182613?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "정윤재 에디터",
+    "published": "2026-12-23T00:10:00.0000000Z",
+    "summary": "[블록미디어 정윤재 에디터] 디지털자산계의 외환거래소 히바치(Hibachi)가 스테이블코인을 기반으로 글로벌 외환(FX)시장 진출에 나선다. 은행과 기관투자자 유치를 위해 거래 인프라도 전면 개편한다. 히바치는 22일 공식 X(옛 트위터)를 통해 이 같은 내용을 담은 중장기 사업 로드맵을 공개했다. 히바치는 향후 6~8주간 △계정 관리 △신규 고객 등록 △자금 입출금 △거래 시스템 연동 체계를 개편할 계획이다. 은행과 프라임브로커, 전문 트레이딩 업체 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-084432.jpg",
+    "categories": [
+      "기업소식",
+      "FIX",
+      "KYC",
+      "스테이블코인",
+      "외환시장",
+      "프라임브로커"
+    ]
+  },
+  {
+    "id": "5b8bddab01",
+    "title": "[코인시황] 비트코인, 앤트로픽 양자 보안 연구 공개에 7% 급등…한때 4.9만달러 돌파",
+    "link": "https://www.blockmedia.co.kr/archives/1182595?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "오수환 기자",
+    "published": "2026-12-22T23:11:39.0000000Z",
+    "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 인공지능(AI) 기업 앤트로픽의 양자컴퓨팅 위협 대응 연구 공개에 힘입어 7% 넘게 급등했다. AI와 양자컴퓨팅 기술 발전에 따른 암호체계 붕괴 우려로 위축됐던 투자심리가 개선되면서 비트코인은 약 2주 만에 4만9000달러선을 넘어섰다. 23일 오전 8시4분 기준 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 7.01% 상승한 6535만3000원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-081015.png",
+    "categories": [
+      "마켓",
+      "CMC",
+      "시황",
+      "코인시황"
+    ]
+  },
+  {
+    "id": "0b2d208ec9",
+    "title": "2017년 비트코인 고점 맞힌 마크 다우 “비트코인도 결국 소음과 투기일 뿐”",
+    "link": "https://www.blockmedia.co.kr/archives/1182546?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-12-22T23:05:55.0000000Z",
+    "summary": "[블록미디어 명정선 기자] 2017년 비트코인 강세장 정점에서 하락에 베팅해 막대한 수익을 거둔 마크 다우 전 국제통화기금(IMF) 이코노미스트가 브라이언 암스트롱 코인베이스 최고경영자(CEO)를 정면으로 비판했다. 대부분의 디지털자산이 투기에 불과했다는 암스트롱 CEO의 발언을 비트코인에 그대로 돌려준 것이다. 22일(현지시각) 디지털자산 전문매체 유투데이에 따르면 다우는 이날 소셜미디어를 통해 “더 인정하기 어려운 진실은 비트코인 역시 약속했던 것 중 어느 하나도 이뤄내지 [...]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-065151.png",
+    "categories": [
+      "디지털 자산",
+      "CMC",
+      "공매도",
+      "마크 다우",
+      "브라이언 암스트롱",
+      "비트코인"
+    ]
+  },
+  {
+    "id": "237e7de93b",
+    "title": "[속보] 비트코인 4만9000달러 돌파",
+    "link": "https://www.blockmedia.co.kr/archives/1182569?utm_source=general&utm_medium=rss",
+    "source": "블록미디어",
+    "sourceSite": "https://www.blockmedia.co.kr",
+    "author": "명정선 기자",
+    "published": "2026-12-22T22:25:29.0000000Z",
+    "summary": "[블록미디어 명정선 기자]",
+    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-072515.png",
+    "categories": [
+      "디지털 자산",
+      "CMC"
+    ]
+  },
+  {
     "id": "d09d4637ef",
     "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓",
     "link": "https://www.blockmedia.co.kr/archives/1182532?utm_source=general&utm_medium=rss",
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "심영재 특파원",
-    "published": "2026-12-22T21:13:17.0000000Z",
+    "published": "2026-12-22T21:13:17Z",
     "summary": "[멕시코=심영재 특파원] 미국의 개인소비지출(PCE) 물가지수 발표를 하루 앞두고 대중 반도체 수출 규제 우려가 커지면서 뉴욕증시 3대 지수가 동반 하락했다. 첨단 인공지능(AI) 기술의 중국 유입을 제한하는 법안이 미 의회를 통과하자 반도체주에 매도세가 몰렸다. 엔비디아의 장기 신용등급 강등까지 겹치면서 나스닥은 나흘 연속 상승세를 마감했다. 나스닥 2만4746…반도체 ETF 5% 하락 CNBC에 따르면, 22일(현지시각) 나스닥종합지수는 전 거래일보다 271.30포인트(1.08%) 내린 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-061236.jpg",
     "categories": [
@@ -25,7 +133,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "심영재 특파원",
-    "published": "2026-12-22T21:02:14.0000000Z",
+    "published": "2026-12-22T21:02:14Z",
     "summary": "[멕시코=심영재 특파원] 미국의 11월 개인소비지출(PCE) 물가지수와 3분기 국내총생산(GDP) 확정치 발표를 하루 앞두고 비트코인이 4만7000달러를 돌파했다. 22일(현지시각) 코인마켓캡에 따르면 디지털자산(가상자산) 시가총액은 전일 대비 3.31% 늘어난 1조7200억달러였다. CMC20 지수는 4.93% 오른 99.81을 기록했고 공포·탐욕 지수는 8로 ‘극단적 공포’에 머물렀다. 비트코인 4만7412달러…솔라나 60달러 회복 이날 비트코인(BTC)은 장중 4만4949.36달러까지 밀렸다. 이후 4만7412.99달러로 전일 대비 5.23%, 1시간 전보다 4.04% 올랐다. [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-063519.jpg",
     "categories": [
@@ -44,7 +152,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "명정선 기자",
-    "published": "2026-12-22T20:57:34.0000000Z",
+    "published": "2026-12-22T20:57:34Z",
     "summary": "[블록미디어 명정선 기자] 비트코인이 3% 넘게 상승하며 4만7000달러선을 돌파했다. 가격이 급등하면서 하락에 베팅한 투자자들의 숏(매도) 포지션이 30분 만에 1억달러 가까이 강제 청산됐다. 23일 글로벌 디지털자산 거래소 오케이엑스(OKX)에 따르면 비트코인은 이날 3.24% 오른 4만7043.10달러에 거래됐다. 디지털자산 파생상품 시장에서는 30분 동안 총 1억10만달러 규모의 포지션이 강제 청산됐다. 이 가운데 숏 포지션이 9600만달러로 전체의 96%를 차지했다. 상승에 베팅한 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-055615.jpg",
     "categories": [
@@ -63,7 +171,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "명정선 기자",
-    "published": "2026-12-22T20:57:07.0000000Z",
+    "published": "2026-12-22T20:57:07Z",
     "summary": "[블록미디어 명정선 기자] 미국 인공지능(AI) 기업 앤트로픽이 양자컴퓨터 공격으로부터 비트코인과 지캐시(ZEC) 등 디지털자산을 보호하기 위한 연구 결과를 공개했다. 자체 AI 모델인 클로드(Claude)를 활용해 비트코인의 암호 체계 개편안을 검토하고 양자내성 기술을 적용하는 방안을 제시했다. 22일(현지시각) 앤트로픽은 소프트웨어 개발 플랫폼 깃허브에 ‘크립토 노트(Crypto Notes)’라는 이름의 암호학 연구 자료를 공개했다. 양자컴퓨터의 연산 능력이 발전하면서 기존 디지털자산의 보안 체계가 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/06/20260613-105518-scaled.jpg",
     "categories": [
@@ -82,7 +190,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "이정화 기자",
-    "published": "2026-12-22T20:42:02.0000000Z",
+    "published": "2026-12-22T20:42:02Z",
     "summary": "[블록미디어 이정화 기자] 코스닥 상장사 비트맥스가 보유 중인 비트코인(BTC) 전량을 처분한다는 소식에도 상한가로 직행했다. 대규모 제3자배정 유상증자와 상장사 경영권 인수 추진이 투자심리를 자극한 결과다. 하지만 주가 급등의 이면에는 기존 주주 지분율이 4분의 1 토막 나는 77% 수준의 대규모 지분 희석 우려가 자리 잡고 있다. 23일 한국거래소에 따르면 비트맥스는 전날(22일) 전 거래일 대비 29.98% 급등한 1214원에 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/12/20261223-053954-scaled.png",
     "categories": [
@@ -101,7 +209,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "심영재 특파원",
-    "published": "2026-12-22T20:17:47.0000000Z",
+    "published": "2026-12-22T20:17:47Z",
     "summary": "[멕시코=심영재 특파원] 비트마인 이머전 테크놀로지스가 코인베이스, BNY 등과 이더리움(ETH)의 양자내성 암호 도입에 대비하는 기관 연합을 출범시켰다. 이더리움 개발진이 암호 체계를 바꾸는 동안 거래소와 수탁기관도 고객 자산에 대한 접근과 스테이킹 서비스를 유지할 수 있도록 준비하는 게 목표다. 9개 기관 참여⋯거래 검증 시스템 전환 준비 22일(현지시각) 비트코인닷컴에 따르면 비트마인은 이날 ‘양자내성 기관 연합(Post-Quantum Institutional Alliance)’ 출범을 발표했다. [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/01/20260114-213845.jpg",
     "categories": [
@@ -120,7 +228,7 @@
     "source": "블록미디어",
     "sourceSite": "https://www.blockmedia.co.kr",
     "author": "심영재 특파원",
-    "published": "2026-12-22T20:07:07.0000000Z",
+    "published": "2026-12-22T20:07:07Z",
     "summary": "[멕시코=심영재 특파원] 일본 노무라홀딩스가 디지털자산(가상자산) 자회사 레이저디지털(Laser Digital)의 거래 업무를 대폭 줄였다. 지난해 말 레이저디지털에서 수백만달러 규모의 손실이 발생한 뒤다. 노무라가 자회사 매각을 검토하는 가운데 레이저디지털은 펀드 운용과 디지털자산 기업 투자를 이어가고 있다. 거래 대부분 멈춰⋯두바이 직원들은 근무 중 파델 22일(현지시각) 코인텔레그래프가 인용한 블룸버그 보도에 따르면 레이저디지털 두바이 사무소 직원들은 거래 업무 대부분이 중단되자 근무 [...]",
     "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2025/10/20251007-094857.jpg",
     "categories": [
@@ -17628,20 +17736,6 @@
     ]
   },
   {
-    "id": "1c129500c7",
-    "title": "가상자산 공포·탐욕 지수 15점, 6월 10일 이후 최저",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/438442",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이준한",
-    "published": "2026-11-14T21:17:52Z",
-    "summary": "가상자산 공포·탐욕 지수가 15일 15점으로 내려가 올해 6월 10일 이후 최저를 기록했다. 코인마켓캡은 15일 지수를 ‘극단적 공포’로 분류했다(시장 자료). 점수는 7일 32점에서 13일 18점으로 낮아졌으며, 15일 수치는 7일보다 17점, 13일보다 3점 낮다. 코인마켓캡은 올해 6월 10일 지수를 14점으로 집계해 당시에도 ‘극단적 공포’로 분류했다. 15일 점수는 당시보다 1점 높다(당시 지수 자료). 공포·탐욕 지수는 가상자산 시장 심리를 나타내는 지표다. 코인마켓캡은 지수 설명 페이지에서 시가총액 상위 10개 가상자산의 가격 흐름(스테이블코인 제외), 비트코인(BTC)과 이더리움(ETH)의 30일 예상 변동성, 두 자산 옵션시장의 풋·콜 비율... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/lolmfxped0.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
     "id": "1d8a179a60",
     "title": "거래 공개 없이 북한 연계 입금 구별…아즈텍, 노트 일련번호 활용",
     "link": "https://www.tokenpost.kr/news/blockchain/438443",
@@ -17653,6 +17747,20 @@
     "image": "https://f1.tokenpost.kr/2026/11/7z9spcwyi0.jpg",
     "categories": [
       "블록체인"
+    ]
+  },
+  {
+    "id": "1c129500c7",
+    "title": "가상자산 공포·탐욕 지수 15점, 6월 10일 이후 최저",
+    "link": "https://www.tokenpost.kr/news/cryptocurrency/438442",
+    "source": "토큰포스트",
+    "sourceSite": "https://www.tokenpost.kr",
+    "author": "이준한",
+    "published": "2026-11-14T21:17:52Z",
+    "summary": "가상자산 공포·탐욕 지수가 15일 15점으로 내려가 올해 6월 10일 이후 최저를 기록했다. 코인마켓캡은 15일 지수를 ‘극단적 공포’로 분류했다(시장 자료). 점수는 7일 32점에서 13일 18점으로 낮아졌으며, 15일 수치는 7일보다 17점, 13일보다 3점 낮다. 코인마켓캡은 올해 6월 10일 지수를 14점으로 집계해 당시에도 ‘극단적 공포’로 분류했다. 15일 점수는 당시보다 1점 높다(당시 지수 자료). 공포·탐욕 지수는 가상자산 시장 심리를 나타내는 지표다. 코인마켓캡은 지수 설명 페이지에서 시가총액 상위 10개 가상자산의 가격 흐름(스테이블코인 제외), 비트코인(BTC)과 이더리움(ETH)의 30일 예상 변동성, 두 자산 옵션시장의 풋·콜 비율... 더보기",
+    "image": "https://f1.tokenpost.kr/2026/11/lolmfxped0.jpg",
+    "categories": [
+      "암호화폐"
     ]
   },
   {
@@ -31194,96 +31302,6 @@
     "image": "https://f1.tokenpost.kr/2026/11/wy3d6xwp5h.jpeg",
     "categories": [
       "암호화폐"
-    ]
-  },
-  {
-    "id": "51b880fbc1",
-    "title": "삼성 월렛, 11월 미국 갤럭시서 수이 기반 USDC 지원 예정",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/433909",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이도현",
-    "published": "2026-11-06T06:25:39Z",
-    "summary": "삼성전자($005930)가 11월 중 미국의 적격 갤럭시 이용자에게 삼성 월렛의 수이(SUI) 기반 USDC 지원을 시작할 예정이다. USDC는 달러 가치에 연동된 스테이블코인으로, 이용자는 월렛에서 이를 보유하고 전송할 수 있게 된다. 수이 네트워크 공식 계정은 11월 3일 미국의 적격 갤럭시 이용자를 대상으로 이달 중 지원이 시작될 예정이라고 밝혔다. 구체적인 개시일은 제시하지 않았다. 삼성전자는 10월 7일 미국 내 스테이블코인 계정 도입 계획을 발표하면서 첫 지원 자산으로 USDC, 네트워크 파트너로 솔라나(SOL)와 수이를 제시했다. 당시 수이 네트워크의 별도 적용 일정은 공개하지 않았다. 스트라이프(Stripe)는 11월 5일 미국의 적격... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/r3nlzt30zj.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "b515b0c0b3",
-    "title": "IBIT 1억500만달러 순유출, 비트코인 매도액과는 달라",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/433907",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "최윤서",
-    "published": "2026-11-06T06:22:01Z",
-    "summary": "블랙록($BLK)의 아이셰어즈(iShares) 비트코인(BTC) 트러스트(IBIT)에서 11월 5일(현지시간) 비트코인 현물 ETF 자금 1억500만달러(약 1415억원)가 순유출됐다. 미국 현물 비트코인 ETF 전체 순유출액은 4억3020만달러(약 5799억원)였다. 파사이드인베스터스(Farside Investors)는 ETF별 일일 자금 흐름표에서 IBIT 유출액이 전체 순유출액의 약 24%였다고 집계했다. 표의 금액은 10만달러 단위로 표시된다. 같은 표에서 상품별로는 피델리티(Fidelity)의 FBTC에서 1억9990만달러(약 2695억원), 그레이스케일(Grayscale)의 GBTC에서 4990만달러(약 673억원), 프랭클린의 EZBC에서 3290만달러(약 443억원)가 순유출됐다. 집계된…",
-    "image": "https://f1.tokenpost.kr/2026/11/7iz8nvqzlu.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "06ba7a0b73",
-    "title": "“해킹 이후 내 자산 돌려받을 수 있을까?”…멕시벤처스(MEXC Ventures), 거래소 보안 5대 점검 기준 제시",
-    "link": "https://www.tokenpost.kr/news/insights/433906",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "이도현",
-    "published": "2026-11-06T06:21:43Z",
-    "summary": "암호화폐 거래소 보안의 평가 기준이 사고 예방을 넘어 피해 보전 능력과 정보 공개 수준으로 확대되고 있다. 멕시벤처스(MEXC Ventures)는 리서치를 통해 이용자가 거래소를 선택할 때 보호기금, 준비금 증명(PoR), 출금 통제, 공시 습관, 계정 보안 등 다섯 가지 항목을 점검해야 한다고 제시했다. 거래소의 안전성은 홍보 문구보다 직접 확인할 수 있는 자료와 대응 절차를 통해 판단해야 한다는 분석이다.보고서는 대형 거래소에서도 보안 사고가 발생할 수 있으며, 사고 이후 이용자 자산을 보전하는 방식에는 차이가 있다고 짚었다. 전액 보전을 발표하고 출금을 재개하는 과정에서 보호기금뿐 아니라 회사 재원까지 동원되는 경우도... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/6x1lkyck3m.png",
-    "categories": [
-      "인사이트"
-    ]
-  },
-  {
-    "id": "b7bbc5269d",
-    "title": "업비트 콜드월렛 99.17%…거래소별 산정 기준은 달라",
-    "link": "https://www.tokenpost.kr/news/cryptocurrency/433902",
-    "source": "토큰포스트",
-    "sourceSite": "https://www.tokenpost.kr",
-    "author": "김하린",
-    "published": "2026-11-06T06:05:12Z",
-    "summary": "바이낸스 해킹 뒤 거래소들이 보관 비율을 공개하는 가운데, 업비트는 9월 말 기준 자산의 99.17%를 콜드월렛에 뒀다. 거래소마다 계산 대상과 기준일이 달라 비율만으로 보안 수준을 직접 비교하기는 어렵다. 업비트는 3일 9월 말 자산의 99.17%를 콜드월렛에, 0.83%를 핫월렛에 보관했다고 밝혔다. 해당 수치는 금융감독원에 제출한 자료에도 담겼다. 두나무 대변인은 고객 디지털 자산 가운데 핫월렛 보유량을 1% 미만으로 유지하는 것이 목표라고 말했다. 같은 시점 다른 원화 거래소의 비율은 빗썸 94.76%, 코인원 85%, 디지털엑스(옛 코빗) 82.79%, 고팍스 80.54%였다고 코인텔레그래프(Cointelegraph)는 전했다. 현행 규정은... 더보기",
-    "image": "https://f1.tokenpost.kr/2026/11/mt8v6spvs1.jpg",
-    "categories": [
-      "암호화폐"
-    ]
-  },
-  {
-    "id": "e89e80e570",
-    "title": "러시아, 디지털자산 금지에서 제도권 편입으로…12월 비트코인 거래 허용(종합)",
-    "link": "https://www.blockmedia.co.kr/archives/1162319?utm_source=general&utm_medium=rss",
-    "source": "블록미디어",
-    "sourceSite": "https://www.blockmedia.co.kr",
-    "author": "이정화 기자",
-    "published": "2026-11-06T05:51:12Z",
-    "summary": "[블록미디어 이정화 기자] 러시아가 디지털자산(가상자산) 전면 금지 정책에서 벗어나 국가가 감독하는 합법적인 거래시장 구축에 속도를 내고 있다. 비트코인 채굴 합법화에 이어 거래소와 수탁기관에 대한 규제 체계를 마련했으며 오는 12월부터 모스크바 거래소에서 비트코인과 이더리움 거래를 시작할 예정이다. 러시아의 정책 전환은 2024년 8월 블라디미르 푸틴 대통령이 디지털자산 채굴 합법화 법안에 서명하면서 본격화됐다. 같은 해 11월 시행된 법률에 [...]",
-    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261106-145012.png",
-    "categories": [
-      "디지털 자산",
-      "해외 정책"
-    ]
-  },
-  {
-    "id": "45cc06992b",
-    "title": "유럽 최대 운용사 아문디, 이더리움에서 주가지수펀드 토큰화",
-    "link": "https://www.blockmedia.co.kr/archives/1162310?utm_source=general&utm_medium=rss",
-    "source": "블록미디어",
-    "sourceSite": "https://www.blockmedia.co.kr",
-    "author": "함지현 기자",
-    "published": "2026-11-06T05:45:17Z",
-    "summary": "[블록미디어 함지현 기자] 유럽 최대 자산운용사 아문디(Amundi)가 유럽 대표 주가지수를 추종하는 펀드의 지분을 이더리움 블록체인에서 토큰화했다. 6일 업계에 따르면 아문디는 5일 ‘아문디 코어 STOXX 유럽 600(Amundi Core STOXX Europe 600)’ 펀드의 토큰화 지분 클래스를 출시했다고 발표했다. 해당 펀드는 유럽 주요 국가의 대형주·중형주·소형주 600개 기업으로 구성된 STOXX 유럽 600 지수를 추종한다. 유럽 주식시장 전반에 분산 투자할 [...]",
-    "image": "https://cdn.blockmedia.co.kr/wp-content/uploads/2026/11/20261106-143705.png",
-    "categories": [
-      "디지털 자산",
-      "STOXX 유럽 600",
-      "아문디",
-      "이더리움",
-      "카세이스",
-      "펀드 토큰화"
     ]
   },
   {
